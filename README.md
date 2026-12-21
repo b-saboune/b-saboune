@@ -58,12 +58,11 @@ Des projets d'école, des projets de hackathon et des essais perso. J'en fais be
 ## ⭐ Mon activité sur GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=b-saboune&show_icons=true&locale=fr&hide_border=true&title_color=1a9a66&icon_color=1a9a66&text_color=57606a&bg_color=ffffff&count_private=true" height="165" alt="Statistiques GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=b-saboune&show_icons=true&locale=fr&hide_border=true&title_color=1a9a66&icon_color=1a9a66&text_color=57606a&bg_color=ffffff&count_private=true&hide_rank=true&hide=prs,issues" height="165" alt="Statistiques GitHub" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=b-saboune&layout=compact&locale=fr&hide_border=true&title_color=1a9a66&text_color=57606a&bg_color=ffffff" height="165" alt="Langages les plus utilisés" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/b-saboune?style=flat-square&label=%E2%AD%90%20%C3%A9toiles&color=1a9a66" alt="Étoiles" />
   <img src="https://img.shields.io/github/followers/b-saboune?style=flat-square&label=abonn%C3%A9s&color=57606a" alt="Abonnés" />
   <img src="https://komarev.com/ghpvc/?username=b-saboune&label=visites&color=1a9a66&style=flat-square" alt="Visites du profil" />
 </p>
