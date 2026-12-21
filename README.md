@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Brahim Fadoul Saboune, développeur full stack et gestion de projet IT" width="100%" />
+  <img src="assets/header-clair.svg" alt="Brahim Fadoul Saboune, développeur full stack et gestion de projet IT" width="100%" />
 </p>
 
 <p align="center">
@@ -47,12 +47,12 @@ Des projets d'école, des projets de hackathon et des essais perso. J'en fais be
 ## Quelques projets
 
 <p align="center">
-  <a href="https://github.com/b-saboune/Archipel_Project_Terminators"><img src="assets/card-archipel.svg" width="49%" alt="Archipel P2P" /></a>
-  <a href="https://github.com/b-saboune/App_MyTaf"><img src="assets/card-mytaf.svg" width="49%" alt="MYTAF" /></a>
-  <a href="https://github.com/b-saboune/Groupe-4-tp-8-monitoring-devops"><img src="assets/card-monitoring.svg" width="49%" alt="Monitoring DevOps" /></a>
-  <a href="https://github.com/b-saboune/Groupe-4-TP-7-mon-app-DevOps"><img src="assets/card-ecs.svg" width="49%" alt="Déploiement AWS ECS" /></a>
-  <a href="https://github.com/b-saboune/Projet_aws"><img src="assets/card-aws.svg" width="49%" alt="Calculatrice sur AWS" /></a>
-  <a href="https://github.com/b-saboune/E-Shop"><img src="assets/card-eshop.svg" width="49%" alt="E-Shop" /></a>
+  <a href="https://github.com/b-saboune/Archipel_Project_Terminators"><img src="assets/card-archipel-clair.svg" width="49%" alt="Archipel P2P" /></a>
+  <a href="https://github.com/b-saboune/App_MyTaf"><img src="assets/card-mytaf-clair.svg" width="49%" alt="MYTAF" /></a>
+  <a href="https://github.com/b-saboune/Groupe-4-tp-8-monitoring-devops"><img src="assets/card-monitoring-clair.svg" width="49%" alt="Monitoring DevOps" /></a>
+  <a href="https://github.com/b-saboune/Groupe-4-TP-7-mon-app-DevOps"><img src="assets/card-ecs-clair.svg" width="49%" alt="Déploiement AWS ECS" /></a>
+  <a href="https://github.com/b-saboune/Projet_aws"><img src="assets/card-aws-clair.svg" width="49%" alt="Calculatrice sur AWS" /></a>
+  <a href="https://github.com/b-saboune/E-Shop"><img src="assets/card-eshop-clair.svg" width="49%" alt="E-Shop" /></a>
 </p>
 
 <details>
