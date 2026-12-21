@@ -56,6 +56,8 @@ Des projets d'école, des projets de hackathon et des essais perso. J'en fais be
 </p>
 
 
+## Mon activité sur GitHub
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=b-saboune&show_icons=true&locale=fr&hide_border=true&title_color=1a9a66&icon_color=1a9a66&text_color=57606a&bg_color=ffffff&count_private=true&hide_rank=true&hide=prs,issues" height="165" alt="Statistiques GitHub" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=b-saboune&layout=compact&locale=fr&hide_border=true&title_color=1a9a66&text_color=57606a&bg_color=ffffff" height="165" alt="Langages les plus utilisés" />
