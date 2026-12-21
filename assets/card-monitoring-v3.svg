@@ -7,7 +7,6 @@
 </style>
 <g class="c">
 <rect x="1" y="1" width="418" height="138" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="1" y="1" width="5" height="138" rx="2" fill="#1a9a66"/>
 <text class="s" x="24" y="38" font-size="19" font-weight="700" fill="#1f2328">Monitoring DevOps</text>
 <text class="s" x="24" y="66" font-size="14" fill="#57606a">Prometheus, Grafana et Alertmanager</text>
 <text class="s" x="24" y="86" font-size="14" fill="#57606a">sur une app Node.js. TP en groupe.</text>

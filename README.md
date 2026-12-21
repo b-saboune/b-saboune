@@ -47,12 +47,12 @@ Des projets d'école, des projets de hackathon et des essais perso. J'en fais be
 ## Quelques projets
 
 <p align="center">
-  <a href="https://github.com/b-saboune/Archipel_Project_Terminators"><img src="assets/card-archipel-clair.svg" width="49%" alt="Archipel P2P" /></a>
-  <a href="https://github.com/b-saboune/App_MyTaf"><img src="assets/card-mytaf-clair.svg" width="49%" alt="MYTAF" /></a>
-  <a href="https://github.com/b-saboune/Groupe-4-tp-8-monitoring-devops"><img src="assets/card-monitoring-clair.svg" width="49%" alt="Monitoring DevOps" /></a>
-  <a href="https://github.com/b-saboune/Groupe-4-TP-7-mon-app-DevOps"><img src="assets/card-ecs-clair.svg" width="49%" alt="Déploiement AWS ECS" /></a>
-  <a href="https://github.com/b-saboune/Projet_aws"><img src="assets/card-aws-clair.svg" width="49%" alt="Calculatrice sur AWS" /></a>
-  <a href="https://github.com/b-saboune/E-Shop"><img src="assets/card-eshop-clair.svg" width="49%" alt="E-Shop" /></a>
+  <a href="https://github.com/b-saboune/Archipel_Project_Terminators"><img src="assets/card-archipel-v3.svg" width="49%" alt="Archipel P2P" /></a>
+  <a href="https://github.com/b-saboune/App_MyTaf"><img src="assets/card-mytaf-v3.svg" width="49%" alt="MYTAF" /></a>
+  <a href="https://github.com/b-saboune/Groupe-4-tp-8-monitoring-devops"><img src="assets/card-monitoring-v3.svg" width="49%" alt="Monitoring DevOps" /></a>
+  <a href="https://github.com/b-saboune/Groupe-4-TP-7-mon-app-DevOps"><img src="assets/card-ecs-v3.svg" width="49%" alt="Déploiement AWS ECS" /></a>
+  <a href="https://github.com/b-saboune/Projet_aws"><img src="assets/card-aws-v3.svg" width="49%" alt="Calculatrice sur AWS" /></a>
+  <a href="https://github.com/b-saboune/E-Shop"><img src="assets/card-eshop-v3.svg" width="49%" alt="E-Shop" /></a>
 </p>
 
 <details>

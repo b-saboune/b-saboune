@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140">
 <style>
-.c{opacity:0;animation:in .7s ease-out 0.75s forwards}
+.c{opacity:0;animation:in .7s ease-out 0.45s forwards}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .dot{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
 .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:Consolas,Menlo,monospace}
 </style>
 <g class="c">
 <rect x="1" y="1" width="418" height="138" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="1" y="1" width="5" height="138" rx="2" fill="#1a9a66"/>
-<text class="s" x="24" y="38" font-size="19" font-weight="700" fill="#1f2328">E-Shop</text>
-<text class="s" x="24" y="66" font-size="14" fill="#57606a">Boutique en ligne construite avec</text>
-<text class="s" x="24" y="86" font-size="14" fill="#57606a">Laravel et Tailwind CSS.</text>
-<circle class="dot" cx="30" cy="114" r="5" fill="#FF2D20"/>
-<text class="m" x="42" y="119" font-size="13" fill="#424a53">Laravel · Tailwind</text>
+<text class="s" x="24" y="38" font-size="19" font-weight="700" fill="#1f2328">Déploiement AWS ECS</text>
+<text class="s" x="24" y="66" font-size="14" fill="#57606a">Conteneur sur Fargate avec load</text>
+<text class="s" x="24" y="86" font-size="14" fill="#57606a">balancer et auto-scaling. TP en groupe.</text>
+<circle class="dot" cx="30" cy="114" r="5" fill="#FF9900"/>
+<text class="m" x="42" y="119" font-size="13" fill="#424a53">Docker · AWS</text>
 <text class="m" x="396" y="119" font-size="13" fill="#1a9a66" text-anchor="end">voir le code →</text>
 </g></svg>
