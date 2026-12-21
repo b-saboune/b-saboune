@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brahim-fadoul-saboune"><img src="https://img.shields.io/badge/LinkedIn-Brahim%20Fadoul%20Saboune-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:brahimfadoulsaboun@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-2bd391?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Lomé-Togo-13233f?style=for-the-badge&logo=googlemaps&logoColor=2bd391" alt="Lomé, Togo" />
+  <a href="mailto:brahimfadoulsaboun@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-1a9a66?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Lomé-Togo-57606a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lomé, Togo" />
 </p>
 
 ## À propos
@@ -38,8 +38,8 @@ Des projets d'école, des projets de hackathon et des essais perso. J'en fais be
 ## Ce que j'utilise
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,flutter,laravel,php,python&theme=dark" alt="Langages et frameworks" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,linux&theme=dark" alt="Bases de données et outils" />
+  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,flutter,laravel,php,python&theme=light" alt="Langages et frameworks" /><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,git,github,linux&theme=light" alt="Bases de données et outils" />
 </p>
 
 <p align="center"><sub>Je m'intéresse aussi de plus en plus à la data : Power BI et Python.</sub></p>

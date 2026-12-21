@@ -6,12 +6,12 @@
 .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:Consolas,Menlo,monospace}
 </style>
 <g class="c">
-<rect x="1" y="1" width="418" height="138" rx="12" fill="#0f1a2e" stroke="#22304a"/>
-<rect x="1" y="1" width="5" height="138" rx="2" fill="#2bd391"/>
-<text class="s" x="24" y="38" font-size="19" font-weight="700" fill="#ffffff">Archipel P2P</text>
-<text class="s" x="24" y="66" font-size="14" fill="#a9b6cc">Fichiers et messages en pair-à-pair,</text>
-<text class="s" x="24" y="86" font-size="14" fill="#a9b6cc">chiffrés de bout en bout. Hackathon.</text>
+<rect x="1" y="1" width="418" height="138" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="1" y="1" width="5" height="138" rx="2" fill="#1a9a66"/>
+<text class="s" x="24" y="38" font-size="19" font-weight="700" fill="#1f2328">Archipel P2P</text>
+<text class="s" x="24" y="66" font-size="14" fill="#57606a">Fichiers et messages en pair-à-pair,</text>
+<text class="s" x="24" y="86" font-size="14" fill="#57606a">chiffrés de bout en bout. Hackathon.</text>
 <circle class="dot" cx="30" cy="114" r="5" fill="#3776AB"/>
-<text class="m" x="42" y="119" font-size="13" fill="#c9d4e5">Python</text>
-<text class="m" x="396" y="119" font-size="13" fill="#2bd391" text-anchor="end">voir le code →</text>
+<text class="m" x="42" y="119" font-size="13" fill="#424a53">Python</text>
+<text class="m" x="396" y="119" font-size="13" fill="#1a9a66" text-anchor="end">voir le code →</text>
 </g></svg>
